@@ -171,10 +171,10 @@
 		<!-- Signature: sensor / viewfinder panel -->
 		<div class="relative">
 			<div
-				class="relative aspect-[4/3] overflow-hidden rounded-2xl border border-[#34302A] bg-[#1D1A16] bg-[linear-gradient(rgba(242,239,233,0.06)_1px,transparent_1px),linear-gradient(90deg,rgba(242,239,233,0.06)_1px,transparent_1px)] bg-[length:28px_28px]"
+				class="relative aspect-4/3 overflow-hidden rounded-2xl border border-[#34302A] bg-[#1D1A16] bg-[linear-gradient(rgba(242,239,233,0.06)_1px,transparent_1px),linear-gradient(90deg,rgba(242,239,233,0.06)_1px,transparent_1px)] bg-size-[28px_28px]"
 			>
 				<div
-					class="absolute inset-0 bg-gradient-to-br from-[#262019]/40 via-transparent to-[#5C2A1B]/20"
+					class="absolute inset-0 bg-linear-to-br from-[#262019]/40 via-transparent to-[#5C2A1B]/20"
 				></div>
 
 				<!-- scanning indicator: built-in Tailwind animate-pulse, no custom keyframes -->
@@ -241,6 +241,7 @@
 						This runs a simulated scan against a sample feed so you can see the response shape — a
 						status, a confidence score, and a timestamp — exactly what your integration receives.
 					</p>
+					<!-- svelte-ignore event_directive_deprecated -->
 					<button
 						on:click={runScan}
 						disabled={scanState === 'scanning'}
