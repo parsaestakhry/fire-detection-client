@@ -12,7 +12,7 @@
 			<a href="#specs" class="transition hover:text-[#F2EFE9]">Specs</a>
 		</nav>
 		<a
-			href="#demo"
+			href="/login"
 			class="rounded-full bg-[#FF5A2E] px-6 py-3 text-sm font-medium text-[#14120F] transition hover:bg-[#FF7A4D]"
 		>
 			Login
