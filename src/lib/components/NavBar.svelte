@@ -13,9 +13,9 @@
 		</nav>
 		<a
 			href="#demo"
-			class="rounded-full border border-[#34302A] px-4 py-2 text-sm transition hover:border-[#FF5A2E] hover:text-[#FF5A2E]"
+			class="rounded-full bg-[#FF5A2E] px-6 py-3 text-sm font-medium text-[#14120F] transition hover:bg-[#FF7A4D]"
 		>
-			Try a scan
+			Login
 		</a>
 	</div>
 </header>
