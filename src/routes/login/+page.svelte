@@ -103,7 +103,7 @@
 			<p class="text-sm text-[#9C9488]">
 				Don't have an account?
 				<a
-					href="/signup"
+					href="/registration"
 					class="text-[#F2EFE9] underline decoration-[#34302A] underline-offset-4 transition hover:text-[#FF5A2E]"
 				>
 					Create one
